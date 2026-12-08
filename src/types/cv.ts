@@ -13,7 +13,14 @@ export interface Education {
   location?: string;
   description?: string;
   thesis?: string;
-  coursework?: string[];
+  minor?: string;
+  gpa?: {
+    value: string;
+    label: string;
+    note?: string;
+  };
+  thesisGrade?: string;
+  coursework?: { course: string; grade: string }[];
   supervisor?: {
     name: string;
     title: string;
