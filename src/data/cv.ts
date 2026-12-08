@@ -11,9 +11,23 @@ export const skills: Skill[] = [
   { title: 'Research Methods', description: 'EEG/ERP, EEG microstate analysis, psychophysiological measurement, and statistical analysis.' },
   { title: 'Programming & Analysis Tools', description: 'Python, MATLAB, R, SPSS, and JASP.' },
 ]
-export const memberships: string[] = [
-  'The Japanese Psychological Association · 2024–present',
-  'Japanese Society for Physiological Psychology and Psychophysiology · 2024–present',
+export const memberships = [
+  { title: 'The Japanese Psychological Association', time: '2024–present', role: 'Member' },
+  { title: 'Japanese Society for Physiological Psychology and Psychophysiology', time: '2024–present', role: 'Member' },
+]
+export const engagementActivities = [
+  { role: 'Participant and presenter', title: '43rd and 44th Annual Meetings of the Japanese Society of Physiological Psychology' },
+  { role: 'Guest lecturer', title: 'International Culture Courses' },
+  { role: 'Community volunteer', title: 'Children’s Cafeteria (Kodomo Shokudō) Programs', organization: 'Sagamihara City, Japan' },
+]
+export const additionalExperience: Experience[] = [
+  {
+    company: 'PricewaterhouseCoopers (PwC)',
+    time: 'Feb 2022 - Apr 2022',
+    title: 'Management Consulting Intern',
+    location: 'Shenzhen, China',
+    description: 'Supported consulting projects through data analysis, industry research, and preparation of reports and presentations.',
+  },
 ]
 export const publications: Publication[] = [
   {

@@ -10,7 +10,7 @@ import List from '@/components/ui/List.astro'
     <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Education</h2><CvTimeline elements={education} colored={true} /></section>
     {experiences.length > 0 && <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Research & Teaching Experience</h2><CvTimeline elements={experiences} colored={true} /></section>}
     {skills.length > 0 && <section class="mb-12"><List listTitle="Skills" listItems={skills} /></section>}
-    {memberships.length > 0 && <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Professional Memberships</h2><ul class="list-disc pl-6 space-y-3">{memberships.map(item => <li>{item}</li>)}</ul></section>}
+    {memberships.length > 0 && <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Professional Memberships</h2><ul class="list-disc pl-6 space-y-3">{memberships.map(item => <li>{item.title} · {item.time}</li>)}</ul></section>}
     <p class="text-lg">See <a class="link" href="/papers/">Publications</a> for my research outputs.</p>
   </div>
 </Layout>

@@ -1,0 +1,28 @@
+---
+interface Entry {
+  role: string
+  title: string
+  time?: string
+  organization?: string
+}
+interface Props {
+  title: string
+  entries: Entry[]
+}
+const { title, entries } = Astro.props
+---
+<section class="mt-10">
+  <h2 class="text-2xl font-semibold border-b border-base-300 pb-3">{title}</h2>
+  <ul class="divide-y divide-base-300">
+    {entries.map(entry => (
+      <li class="grid gap-1 py-4 sm:grid-cols-[8rem_10rem_minmax(0,1fr)] sm:gap-4">
+        <span class="text-base-content/70 sm:col-start-1" class:list={[!entry.time && 'hidden sm:block']}>{entry.time}</span>
+        <span class="font-semibold">{entry.role}</span>
+        <div>
+          <p>{entry.title}</p>
+          {entry.organization && <p class="text-base-content/70">{entry.organization}</p>}
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>
