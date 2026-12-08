@@ -1,0 +1,12 @@
+---
+import { Image } from 'astro:assets'
+import portrait from '@/assets/dihao-portrait.jpg'
+
+const { class: className = '' } = Astro.props
+---
+<Image
+  src={portrait}
+  alt="Dihao Wang"
+  width={352}
+  class:list={['mask mask-circle size-44 object-cover object-[50%_25%]', className]}
+/>

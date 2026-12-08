@@ -1,5 +1,5 @@
 ---
-import ProfilePlaceholder from './ProfilePlaceholder.astro'
+import ProfilePortrait from './ProfilePortrait.astro'
 import {profile} from '../../settings'
 import SocialIcons from './SocialIcons.astro'
 
@@ -16,7 +16,7 @@ const {fullName} = profile
 	<div class='flex flex-col my-8 justify-between h-full'>
 		<div>
 			<div class='flex justify-center items-center flex-col'>
-                <ProfilePlaceholder />
+                <ProfilePortrait />
 				<h1 class="text-lg font-black mt-8 hidden lg:block">{fullName}</h1>
 			</div>
 			<div class='mx-4 mt-16'>

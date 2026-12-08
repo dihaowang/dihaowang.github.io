@@ -1,6 +1,6 @@
 ---
 import SocialIcons from './SocialIcons.astro'
-import ProfilePlaceholder from './ProfilePlaceholder.astro'
+import ProfilePortrait from './ProfilePortrait.astro'
 const { fullName, title } = Astro.props
 ---
 <div class="flex-1 min-w-0">
@@ -9,4 +9,4 @@ const { fullName, title } = Astro.props
   <p class="text-lg mb-6 leading-relaxed">I study how emotion and cognition relate to brain activity and physiological responses. I work with EEG and event-related potentials (ERPs), and I am interested in computational approaches, including machine learning.</p>
   <div class="flex gap-4"><SocialIcons /></div>
 </div>
-<div class="shrink-0 lg:block hidden"><ProfilePlaceholder /></div>
+<ProfilePortrait class="order-first shrink-0 max-lg:!size-28 lg:order-last" />
