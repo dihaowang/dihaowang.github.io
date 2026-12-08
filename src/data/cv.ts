@@ -1,4 +1,4 @@
-import type { Education, Experience, Skill, Publication, Presentation } from '@/types/cv'
+import type { Education, Experience, Publication, Presentation } from '@/types/cv'
 export const education: Education[] = [
   { school: 'Komazawa University', time: '2024 - 2026', degree: 'M.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: An Exploration of EEG Activity Corresponding to the Functional Expansion Theory of Disgust.' },
   { school: 'J. F. Oberlin University', time: '2020 - 2024', degree: 'B.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: A Study on the Possibility of Deception Detection Using Chaotic Analysis of Fingertip Photoplethysmographic Signals.' },
@@ -7,9 +7,23 @@ export const experiences: Experience[] = [
   { company: 'Komazawa University', time: 'Aug 2025 - Oct 2025', title: 'Research Assistant', location: 'Tokyo, Japan', description: 'Supported a psychophysiological study of relief following stimulus offset, including experiment preparation, participant coordination, data quality checks, and conference materials.' },
   { company: 'Komazawa University', time: 'Apr 2024 - Jan 2026', title: 'Teaching Assistant', location: 'Tokyo, Japan', description: 'Supported Artificial Intelligence I/II over four semesters and Biological Information Processing in Fall 2025, including laboratory sessions and physiological signal recording and analysis.' },
 ]
-export const skills: Skill[] = [
-  { title: 'Research Methods', description: 'EEG/ERP, EEG microstate analysis, psychophysiological measurement, and statistical analysis.' },
-  { title: 'Programming & Analysis Tools', description: 'Python, MATLAB, R, SPSS, and JASP.' },
+export const skillGroups = [
+  {
+    title: 'Programming & Data Analysis',
+    items: ['Python', 'MATLAB', 'R', 'SPSS', 'JASP'],
+  },
+  {
+    title: 'EEG & Psychophysiology',
+    items: ['EEG and event-related potentials (ERPs)', 'EEG microstate analysis', 'Physiological signal recording and analysis'],
+  },
+  {
+    title: 'Research Methods',
+    items: ['Experimental design', 'Participant coordination', 'Data quality checks and statistical analysis'],
+  },
+  {
+    title: 'Research Communication',
+    items: ['Manuscript writing', 'Conference posters and presentations', 'Instructional materials and lab support'],
+  },
 ]
 export const memberships = [
   { title: 'The Japanese Psychological Association', time: '2024–present', role: 'Member' },

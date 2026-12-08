@@ -3,25 +3,22 @@ import Layout from '@/layouts/Layout.astro'
 import { presentations } from '@/data/cv'
 import { highlightAuthor } from '@/lib/utils'
 ---
-<Layout title="Talks & Presentations | Dihao Wang" description="Conference presentations and scientific meetings.">
+<Layout title="Presentations | Dihao Wang" description="Conference presentations and scientific meetings.">
   <div class="max-w-3xl">
-    <h1 class="text-3xl font-bold mb-8">Talks &amp; Presentations</h1>
-    <section>
-      <h2 class="text-2xl font-semibold border-b border-base-300 pb-3">Conference Presentations</h2>
-      <div class="divide-y divide-base-300">
-        {presentations.map(item => (
-          <article class="py-6">
-            <h3 class="text-xl font-semibold">{item.title}</h3>
-            {item.originalTitle && <p class="mt-1 text-sm text-base-content/70" lang="ja">{item.originalTitle}</p>}
-            <p class="mt-2" set:html={highlightAuthor(item.authors)} />
-            <p class="mt-2 text-base-content/70">{item.status}{item.session && ` (${item.session})`} · {item.time}{item.location && ` · ${item.location}`}</p>
-            <p class="mt-1">{item.journal}</p>
-            {item.presenter && <p class="mt-1 text-sm text-base-content/70">Presenter: {item.presenter}</p>}
-            {item.description && <p class="mt-3 text-lg">{item.description}</p>}
-            {item.program && <p class="mt-3"><a class="link" href={item.program}>Conference program</a></p>}
-          </article>
-        ))}
-      </div>
-    </section>
+    <h1 class="text-3xl font-bold mb-8">Presentations</h1>
+    <div class="divide-y divide-base-300 border-t border-base-300">
+      {presentations.map(item => (
+        <article class="py-6">
+          <h2 class="text-xl font-semibold">{item.title}</h2>
+          {item.originalTitle && <p class="mt-1 text-sm text-base-content/70" lang="ja">{item.originalTitle}</p>}
+          <p class="mt-2" set:html={highlightAuthor(item.authors)} />
+          <p class="mt-2 text-base-content/70">{item.status}{item.session && ` (${item.session})`} · {item.time}{item.location && ` · ${item.location}`}</p>
+          <p class="mt-1">{item.journal}</p>
+          {item.presenter && <p class="mt-1 text-sm text-base-content/70">Presenter: {item.presenter}</p>}
+          {item.description && <p class="mt-3 text-lg">{item.description}</p>}
+          {item.program && <p class="mt-3"><a class="link" href={item.program}>Conference program</a></p>}
+        </article>
+      ))}
+    </div>
   </div>
 </Layout>
