@@ -7,7 +7,34 @@ import List from '@/components/ui/List.astro'
 <Layout title="CV | Dihao Wang">
   <div>
     <h1 class="text-3xl font-bold mb-8">Curriculum Vitae</h1>
-    <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Education</h2><CvTimeline elements={education} colored={true} /></section>
+    <section id="education" class="mb-12 scroll-mt-6">
+      <h2 class="text-2xl font-bold mb-6 border-b pb-2">Education</h2>
+      <div class="space-y-8">
+        {education.map(entry => (
+          <article class="rounded-lg bg-base-200 p-5 sm:p-6">
+            <h3 class="text-xl font-semibold">{entry.degree}</h3>
+            <p class="mt-1">{entry.school} · {entry.time} · {entry.location}</p>
+            {entry.thesis && <p class="mt-4"><strong>Thesis</strong> · {entry.thesis}</p>}
+            {entry.description && <p class="mt-2">{entry.description}</p>}
+            {entry.supervisor && (
+              <p class="mt-3">
+                <strong>Research supervisor</strong> · <a class="link" href={entry.supervisor.url}>Prof. {entry.supervisor.name}</a>,
+                {entry.supervisor.title}. His field is {entry.supervisor.field.toLowerCase()}.
+              </p>
+            )}
+            {entry.coursework && (
+              <div class="mt-4">
+                <h4 class="font-semibold">Selected coursework</h4>
+                <ul class="mt-2 list-disc space-y-1 pl-5">
+                  {entry.coursework.map(course => <li>{course} · 4/4</li>)}
+                </ul>
+                <p class="mt-2 text-sm text-base-content/70">Scores shown are for the listed courses.</p>
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
     {experiences.length > 0 && <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Research & Teaching Experience</h2><CvTimeline elements={experiences} colored={true} /></section>}
     <section class="mb-12"><List listTitle="Skills" listItems={skillGroups.map(group => ({ title: group.title, description: group.items.join(" · ") }))} /></section>
     {memberships.length > 0 && <section class="mb-12"><h2 class="text-2xl font-bold mb-6 border-b pb-2">Professional Memberships</h2><ul class="list-disc pl-6 space-y-3">{memberships.map(item => <li>{item.title} · {item.time}</li>)}</ul></section>}

@@ -7,13 +7,19 @@ import Grid from '@/components/ui/Grid.astro'
 import ArticleList from '@/components/ui/ArticleList.astro'
 import Welcome from '@/components/Welcome.astro'
 const { fullName, title, research_areas } = profile
+const featuredDois = [
+  '10.1016/j.ijpsycho.2026.113451',
+  '10.1016/j.biopsycho.2026.109413',
+  '10.54254/2753-7102/2026.32773',
+]
+const featuredPublications = featuredDois.flatMap(doi => publications.filter(paper => paper.doi === doi))
 ---
 <Layout>
   <div>
     <section class="flex flex-col items-start gap-6 border-b pb-12 lg:flex-row lg:items-center lg:gap-8"><Hero fullName={fullName} title={title} /></section>
     <Welcome />
     <section class="py-12 border-b"><Grid gridTitle="Research Interests" gridItems={research_areas} /></section>
-    {publications.length > 0 && <section class="py-12"><ArticleList listTitle="Selected Publications" listItems={publications.filter(paper => paper.category === 'journal').slice(0,3)} /><a class="link inline-block mt-6" href={`${template.base}/papers/`}>View all publications</a></section>}
+    {featuredPublications.length > 0 && <section class="py-12"><ArticleList listTitle="Selected Publications" listItems={featuredPublications} /><a class="link inline-block mt-6" href={`${template.base}/papers/`}>View all publications</a></section>}
     <section class="py-12"><h2 class="text-3xl font-bold mb-6">Connect</h2><p class="text-lg">Find my academic and professional profiles on <a class="link" href="https://orcid.org/0009-0009-6621-9244">ORCID</a>, <a class="link" href="https://www.linkedin.com/in/dihao-wang-057bb7257/">LinkedIn</a>, and <a class="link" href="https://github.com/dihaowang">GitHub</a>.</p></section>
   </div>
 </Layout>

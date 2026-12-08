@@ -1,7 +1,40 @@
 import type { Education, Experience, Publication, Presentation } from '@/types/cv'
+export const graduateSupervisor = {
+  name: 'Tatsuya Iwaki',
+  title: 'Professor of Psychology at Komazawa University',
+  field: 'Physiological psychology',
+  url: 'https://www.komazawa-u.ac.jp/academics/graduate/humanities/post-29.html',
+}
+
 export const education: Education[] = [
-  { school: 'Komazawa University', time: '2024 - 2026', degree: 'M.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: An Exploration of EEG Activity Corresponding to the Functional Expansion Theory of Disgust.' },
-  { school: 'J. F. Oberlin University', time: '2020 - 2024', degree: 'B.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: A Study on the Possibility of Deception Detection Using Chaotic Analysis of Fingertip Photoplethysmographic Signals.' },
+  {
+    school: 'Komazawa University',
+    time: '2024–2026',
+    degree: 'M.A. in Psychology',
+    location: 'Tokyo, Japan',
+    thesis: 'An Exploration of EEG Activity Corresponding to the Functional Expansion Theory of Disgust',
+    description: 'I used EEG microstate analysis to study how brain activity changes over time during different forms of disgust.',
+    supervisor: graduateSupervisor,
+    coursework: [
+      'Physiological Psychology A/B',
+      'Cognitive Psychology A/B',
+      'Behavior Analysis B',
+      'Advanced Research in Physiological Psychology II A/B',
+    ],
+  },
+  {
+    school: 'J. F. Oberlin University',
+    time: '2020–2024',
+    degree: 'B.A. in Psychology',
+    location: 'Tokyo, Japan',
+    thesis: 'A Study on the Possibility of Deception Detection Using Chaotic Analysis of Fingertip Photoplethysmographic Signals',
+    description: 'I studied how nonlinear analysis of fingertip pulse signals could help detect concealed information.',
+    coursework: [
+      'Statistical Methods in Psychology I/II',
+      'Experimental Psychology Laboratory',
+      'Forensic and Criminal Psychology',
+    ],
+  },
 ]
 export const experiences: Experience[] = [
   { company: 'Komazawa University', time: 'Aug 2025 - Oct 2025', title: 'Research Assistant', location: 'Tokyo, Japan', description: 'Supported a psychophysiological study of relief following stimulus offset, including experiment preparation, participant coordination, data quality checks, and conference materials.' },

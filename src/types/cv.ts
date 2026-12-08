@@ -12,6 +12,14 @@ export interface Education {
   degree: string;
   location?: string;
   description?: string;
+  thesis?: string;
+  coursework?: string[];
+  supervisor?: {
+    name: string;
+    title: string;
+    field: string;
+    url: string;
+  };
 }
 
 export interface Skill {
