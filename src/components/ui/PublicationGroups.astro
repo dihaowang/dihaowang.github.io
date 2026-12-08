@@ -1,0 +1,27 @@
+---
+import type { Publication } from '@/types/cv'
+import { highlightAuthor } from '@/lib/utils'
+interface Props { items: Publication[] }
+const { items } = Astro.props
+const groups = [
+  { key: 'journal', title: 'Journal Articles' },
+  { key: 'conference', title: 'Conference Papers' },
+  { key: 'manuscript', title: 'Manuscripts in Preparation' },
+]
+---
+{groups.map(group => {
+  const papers = items.filter(paper => paper.category === group.key)
+  return papers.length > 0 && <section class="mb-12">
+    <h2 class="text-2xl font-bold mb-6 border-b pb-2">{group.title}</h2>
+    <div class="space-y-6">{papers.map(paper => <article id={`paper-${items.indexOf(paper)+1}`} class="card bg-base-200 scroll-mt-8">
+      <div class="card-body">
+        <h3 class="card-title text-xl">{paper.link ? <a href={paper.link} class="hover:text-accent">{paper.title}</a> : paper.title}</h3>
+        <p class="text-base" set:html={highlightAuthor(paper.authors)} />
+        <p class="text-base"><span class="italic">{paper.journal}</span>{paper.journal && ' · '}{paper.time}</p>
+        <p class="text-sm font-medium">{paper.status}</p>
+        {paper.abstract && <p class="text-base text-base-content/80">{paper.abstract}</p>}
+        {paper.doi && <p class="text-base break-words"><a class="link" href={`https://doi.org/${paper.doi}`}>DOI: {paper.doi}</a></p>}
+      </div>
+    </article>)}</div>
+  </section>
+})}

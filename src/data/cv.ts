@@ -1,0 +1,73 @@
+import type { Education, Experience, Skill, Publication, Presentation } from '@/types/cv'
+export const education: Education[] = [
+  { school: 'Komazawa University', time: '2024 - 2026', degree: 'M.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: An Exploration of EEG Activity Corresponding to the Functional Expansion Theory of Disgust.' },
+  { school: 'J. F. Oberlin University', time: '2020 - 2024', degree: 'B.A. in Psychology', location: 'Tokyo, Japan', description: 'Thesis: A Study on the Possibility of Deception Detection Using Chaotic Analysis of Fingertip Photoplethysmographic Signals.' },
+]
+export const experiences: Experience[] = [
+  { company: 'Komazawa University', time: 'Aug 2025 - Oct 2025', title: 'Research Assistant', location: 'Tokyo, Japan', description: 'Supported a psychophysiological study of relief following stimulus offset, including experiment preparation, participant coordination, data quality checks, and conference materials.' },
+  { company: 'Komazawa University', time: 'Apr 2024 - Jan 2026', title: 'Teaching Assistant', location: 'Tokyo, Japan', description: 'Supported Artificial Intelligence I/II over four semesters and Biological Information Processing in Fall 2025, including laboratory sessions and physiological signal recording and analysis.' },
+]
+export const skills: Skill[] = [
+  { title: 'Research Methods', description: 'EEG/ERP, EEG microstate analysis, psychophysiological measurement, and statistical analysis.' },
+  { title: 'Programming & Analysis Tools', description: 'Python, MATLAB, R, SPSS, and JASP.' },
+]
+export const memberships: string[] = [
+  'The Japanese Psychological Association · 2024–present',
+  'Japanese Society for Physiological Psychology and Psychophysiology · 2024–present',
+]
+export const publications: Publication[] = [
+  {
+    category: 'journal', status: 'Published journal article', time: '2026',
+    title: 'Exploration of EEG activity corresponding to the functional expansion theory of disgust',
+    authors: 'Dihao Wang, Tatsuya Iwaki',
+    journal: 'International Journal of Psychophysiology, 228, 113451',
+    doi: '10.1016/j.ijpsycho.2026.113451', link: 'https://doi.org/10.1016/j.ijpsycho.2026.113451',
+    abstract: 'An EEG microstate study examining the temporal dynamics of different disgust domains.',
+  },
+  {
+    category: 'journal', status: 'Published journal article', time: '2026',
+    title: 'A chaos-based analysis of finger plethysmogram for deception detection: effects of stimulus similarity on concealed information processing',
+    authors: 'Dihao Wang', journal: 'Advances in Social Behavior Research, 17(4), 83–90',
+    doi: '10.54254/2753-7102/2026.32773', link: 'https://doi.org/10.54254/2753-7102/2026.32773',
+    abstract: 'An examination of chaotic dynamics in fingertip pulse signals during concealed information processing.',
+  },
+  {
+    category: 'journal', status: 'Published journal article', time: '2026',
+    title: 'Relief emerges as an offset-locked emotional response: Self-reported and neural evidence',
+    authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', journal: 'Biological Psychology, 211, 109413',
+    doi: '10.1016/j.biopsycho.2026.109413', link: 'https://doi.org/10.1016/j.biopsycho.2026.109413',
+    abstract: 'A study of relief following aversive stimulus termination, combining continuous subjective ratings and EEG.',
+  },
+  {
+    category: 'conference', status: 'Published conference paper', time: '2026',
+    title: 'Early Screening of Mild Cognitive Impairment with Wearable EEG via Explainable Multiple Instance Learning',
+    authors: 'Dihao Wang, Yuwei Li', journal: 'CONF-SEML 2026 · Applied and Computational Engineering',
+    doi: '10.54254/2755-2721/2026.33001', link: 'https://doi.org/10.54254/2755-2721/2026.33001',
+  },
+  {
+    category: 'conference', status: 'Published conference paper', time: '2024',
+    title: 'Integrative approaches in cognitive neuroscience: Computational tools for analyzing EEG and fMRI data',
+    authors: 'Yi Hu, Dihao Wang', journal: 'CONF-MLA 2024 · Applied and Computational Engineering, 82, 148–153',
+    doi: '10.54254/2755-2721/82/20240963', link: 'https://doi.org/10.54254/2755-2721/82/20240963',
+  },
+  {
+    category: 'conference', status: 'Published conference paper', time: '2024',
+    title: 'Sleep stages and brain oscillations: An in-depth analysis using quantitative and mathematical models',
+    authors: 'Dihao Wang', journal: 'ICEGEE 2024 · Theoretical and Natural Science, 37, 15–20',
+    doi: '10.54254/2753-8818/37/20240221', link: 'https://doi.org/10.54254/2753-8818/37/20240221',
+  },
+  {
+    category: 'conference', status: 'Published conference paper', time: '2024',
+    title: "EEG and brain network analysis in the early diagnosis of Alzheimer's disease",
+    authors: 'Dihao Wang', journal: 'ICBioMed 2024 · Theoretical and Natural Science, 58, 60–65',
+    doi: '10.54254/2753-8818/58/20241336', link: 'https://doi.org/10.54254/2753-8818/58/20241336',
+  },
+  {
+    category: 'manuscript', status: 'Manuscript in preparation · not published', time: '2026',
+    title: 'Temporal Coupling Between EEG Microstate Dynamics and Autonomic Responses During Disgust Processing',
+    authors: 'Dihao Wang, Tatsuya Iwaki', journal: '',
+  },
+]
+export const presentations: Presentation[] = [
+  { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', time: '2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering, Tokyo, Japan', status: 'Oral presentation' },
+]

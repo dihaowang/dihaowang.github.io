@@ -1,0 +1,12 @@
+---
+import SocialIcons from './SocialIcons.astro'
+import ProfilePlaceholder from './ProfilePlaceholder.astro'
+const { fullName, title } = Astro.props
+---
+<div class="flex-1 min-w-0">
+  <h1 class="text-4xl font-bold mb-4">Welcome! I'm <span class="text-secondary">{fullName}</span></h1>
+  <p class="text-xl text-base-content/70 mb-4">{title}</p>
+  <p class="text-lg mb-6 leading-relaxed">I study how emotion and cognition relate to brain activity and physiological responses. My interests span EEG/ERP, EEG microstates, and computational approaches to psychological research.</p>
+  <div class="flex gap-4"><SocialIcons /></div>
+</div>
+<div class="shrink-0 lg:block hidden"><ProfilePlaceholder /></div>
