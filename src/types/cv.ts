@@ -19,6 +19,7 @@ export interface Education {
     title: string;
     field: string;
     url: string;
+    labUrl?: string;
   };
 }
 

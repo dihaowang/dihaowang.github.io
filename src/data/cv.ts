@@ -2,7 +2,8 @@ import type { Education, Experience, Publication, Presentation } from '@/types/c
 export const graduateSupervisor = {
   name: 'Tatsuya Iwaki',
   title: 'Professor of Psychology at Komazawa University',
-  field: 'Physiological psychology',
+  field: 'Physiological psychology and EEG research on emotion',
+  labUrl: 'https://sites.google.com/view/iwakilab/%E3%83%9B%E3%83%BC%E3%83%A0',
   url: 'https://www.komazawa-u.ac.jp/academics/graduate/humanities/post-29.html',
 }
 
@@ -29,6 +30,12 @@ export const education: Education[] = [
     location: 'Tokyo, Japan',
     thesis: 'A Study on the Possibility of Deception Detection Using Chaotic Analysis of Fingertip Photoplethysmographic Signals',
     description: 'I studied how nonlinear analysis of fingertip pulse signals could help detect concealed information.',
+    supervisor: {
+      name: 'Taira Suzuki',
+      title: 'Professor at J. F. Oberlin University',
+      field: 'Experimental psychology, mind–body relationships, and analysis of physiological and behavioral data',
+      url: 'https://www.obirin.ac.jp/professors/postgraduate/tairasuzuki/',
+    },
     coursework: [
       'Statistical Methods in Psychology I/II',
       'Experimental Psychology Laboratory',
