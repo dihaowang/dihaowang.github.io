@@ -82,4 +82,28 @@ export const publications: Publication[] = [
 ]
 export const presentations: Presentation[] = [
   { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', time: 'September 2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering', status: 'Co-authored oral presentation', location: 'Tokyo, Japan', program: 'https://www.jske.org/conference/jske28/program/', description: 'This presentation addressed how the experience of relief unfolds after an unpleasant stimulus ends.' },
+  {
+    title: 'Exploring EEG activity across evolutionary categories of disgust',
+    originalTitle: '嫌悪感の進化的分類に対応した脳波活動の探求',
+    authors: 'Dihao Wang, Tatsuya Iwaki',
+    time: 'April 26, 2026',
+    journal: '44th Annual Meeting of the Japanese Society for Physiological Psychology and Psychophysiology and 34th Annual Meeting of the Japan Society for Research on Emotions',
+    status: 'Poster presentation',
+    session: 'B15',
+    presenter: 'Dihao Wang',
+    location: 'Nagoya University, Higashiyama Campus, Nagoya, Japan',
+    program: 'https://www.k-gakkai.jp/jspp-jsre2026/common/pdf/program.pdf#page=17',
+  },
+  {
+    title: 'A preliminary study of the temporal dynamics of relief following stimulus offset',
+    originalTitle: '刺激のオフセットに伴う安堵感の時間特性に関する予備的研究',
+    authors: 'Tatsuya Iwaki, Yudai Abe, Dihao Wang',
+    time: 'May 25, 2025',
+    journal: '43rd Annual Meeting of the Japanese Society for Physiological Psychology and Psychophysiology',
+    status: 'Co-authored poster presentation',
+    session: 'B17',
+    presenter: 'Tatsuya Iwaki',
+    location: 'Jin-ai University, Echizen, Fukui, Japan',
+    program: 'https://www.k-gakkai.jp/jspp2025/common/pdf/program.pdf#page=11',
+  },
 ]

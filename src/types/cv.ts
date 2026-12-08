@@ -51,6 +51,9 @@ export function isPublication(element: Skill | Publication): element is Publicat
 
 export interface Presentation {
   title: string;
+  originalTitle?: string;
+  session?: string;
+  presenter?: string;
   authors: string;
   time: string;
   journal: string;
