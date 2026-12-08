@@ -1,6 +1,6 @@
 ---
 import Layout from '@/layouts/Layout.astro'
-import { publications, presentations } from '@/data/cv'
+import { publications } from '@/data/cv'
 import PublicationGroups from '@/components/ui/PublicationGroups.astro'
 ---
 <Layout title="Publications | Dihao Wang">
@@ -8,6 +8,6 @@ import PublicationGroups from '@/components/ui/PublicationGroups.astro'
     <h1 class="text-3xl font-bold mb-8">Publications</h1>
     <PublicationGroups items={publications} />
     {publications.length === 0 && <div class="prose max-w-none"><p class="text-lg">A detailed publication list will be added here. You can also find my researcher identifier on <a href="https://orcid.org/0009-0009-6621-9244">ORCID</a>.</p></div>}
-    {presentations.length > 0 && <section><h2 class="text-2xl font-bold mb-6">Conference Presentations</h2><ul class="space-y-6">{presentations.map(item => <li><h3 class="text-xl font-semibold">{item.title}</h3><p>{item.authors}</p><p>{item.journal} · {item.time}</p><p class="text-sm">{item.status}</p></li>)}</ul></section>}
+    <p class="text-lg">See <a class="link" href="/talks/">Talks &amp; Presentations</a> for conference reports.</p>
   </div>
 </Layout>

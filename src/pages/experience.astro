@@ -8,13 +8,14 @@ import { social } from '@/settings'
   <div>
     <h1 class="text-3xl font-bold mb-8">Experience</h1>
     <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-6 border-b pb-2">Research & Teaching</h2>
-      <CvTimeline elements={experiences} colored={true} />
+      <h2 class="text-2xl font-bold mb-6 border-b pb-2">Research Experience</h2>
+      <CvTimeline elements={experiences.filter(entry => entry.title === 'Research Assistant')} colored={true} />
     </section>
     <section class="mb-12">
       <h2 class="text-2xl font-bold mb-6 border-b pb-2">Professional Experience</h2>
       <CvTimeline elements={additionalExperience} colored={true} />
     </section>
+    <p class="text-lg mb-4">See <a class="link" href="/teaching/">Teaching</a> for my course and guest lecture experience.</p>
     <p class="text-lg">Find my professional profile on <a class="link" href={social.linkedin}>LinkedIn</a>.</p>
   </div>
 </Layout>

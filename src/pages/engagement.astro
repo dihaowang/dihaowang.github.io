@@ -3,10 +3,11 @@ import Layout from '@/layouts/Layout.astro'
 import EngagementList from '@/components/ui/EngagementList.astro'
 import { memberships, engagementActivities } from '@/data/cv'
 ---
-<Layout title="Engagement | Dihao Wang" description="Professional memberships, conference participation, guest teaching, and community volunteering.">
+<Layout title="Engagement | Dihao Wang" description="Professional memberships and community volunteering.">
   <div>
     <h1 class="text-3xl font-bold">Engagement</h1>
     <EngagementList title="Professional Memberships" entries={memberships} />
-    <EngagementList title="Academic & Community Activities" entries={engagementActivities} />
+    <EngagementList title="Community Activities" entries={engagementActivities} />
+    <p class="mt-8">See <a class="link" href="/talks/">Talks &amp; Presentations</a> and <a class="link" href="/teaching/">Teaching</a> for academic activities.</p>
   </div>
 </Layout>

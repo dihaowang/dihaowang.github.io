@@ -16,8 +16,6 @@ export const memberships = [
   { title: 'Japanese Society for Physiological Psychology and Psychophysiology', time: '2024–present', role: 'Member' },
 ]
 export const engagementActivities = [
-  { role: 'Participant and presenter', title: '43rd and 44th Annual Meetings of the Japanese Society of Physiological Psychology' },
-  { role: 'Guest lecturer', title: 'International Culture Courses' },
   { role: 'Community volunteer', title: 'Children’s Cafeteria (Kodomo Shokudō) Programs', organization: 'Sagamihara City, Japan' },
 ]
 export const additionalExperience: Experience[] = [
@@ -83,5 +81,5 @@ export const publications: Publication[] = [
   },
 ]
 export const presentations: Presentation[] = [
-  { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', time: '2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering, Tokyo, Japan', status: 'Oral presentation' },
+  { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', time: 'September 2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering', status: 'Co-authored oral presentation', location: 'Tokyo, Japan', program: 'https://www.jske.org/conference/jske28/program/', description: 'This presentation addressed how the experience of relief unfolds after an unpleasant stimulus ends.' },
 ]

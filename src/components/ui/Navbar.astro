@@ -1,14 +1,20 @@
 ---
 import ProfilePortrait from './ProfilePortrait.astro'
-import {profile} from '../../settings'
 import SocialIcons from './SocialIcons.astro'
+import { profile, template } from '@/settings'
 
-
-import { template } from '@/settings'
-
-
-
-const {fullName} = profile
+const { fullName } = profile
+const currentPath = Astro.url.pathname.slice(template.base.length).replace(/\/?$/, '/')
+const pages = [
+  { path: '/', label: 'Home' },
+  { path: '/research/', label: 'Research' },
+  { path: '/papers/', label: 'Publications' },
+  { path: '/talks/', label: 'Talks & Presentations' },
+  { path: '/teaching/', label: 'Teaching' },
+  { path: '/experience/', label: 'Experience' },
+  { path: '/engagement/', label: 'Engagement' },
+  { path: '/cv/', label: 'CV' },
+]
 ---
 <aside
 	class='px-4 pt-4 h-dvh w-[20rem] max-w-[85vw] overflow-y-auto bg-base-200 text-base-content flex flex-col'
@@ -19,29 +25,16 @@ const {fullName} = profile
                 <ProfilePortrait />
 				<h1 class="text-lg font-black mt-8 hidden lg:block">{fullName}</h1>
 			</div>
-			<div class='mx-4 mt-16'>
-				<ul class='space-y-4 menu grow shrink menu-md overflow-y-auto'>
-					<li>
-                        <a href={`${template.base}/`} class='text-lg'>Home</a>
-					</li>
-					<li>
-                        <a href={`${template.base}/research/`} class='text-lg'>Research</a>
-					</li>
-					<li>
-                        <a href={`${template.base}/papers/`} class='text-lg'>Publications</a>
-					</li>
-					<li>
-                        <a href={`${template.base}/experience/`} class='text-lg' aria-current={Astro.url.pathname.replace(/\/$/, '') === `${template.base}/experience` ? 'page' : undefined}>Experience</a>
-                    </li>
-                    <li>
-                        <a href={`${template.base}/engagement/`} class='text-lg' aria-current={Astro.url.pathname.replace(/\/$/, '') === `${template.base}/engagement` ? 'page' : undefined}>Engagement</a>
-                    </li>
-                    <li>
-                        <a href={`${template.base}/cv/`} class='text-lg'>CV</a>
-                    </li>
-                    
-				</ul>
-			</div>
+      <nav class="mx-4 mt-10" aria-label="Site navigation">
+        <ul class="menu menu-md w-full gap-2">
+          {pages.map(({ label, path }) => (
+            <li>
+              <a href={`${template.base}${path}`} class="text-lg"
+                aria-current={currentPath === path ? 'page' : undefined}>{label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
 		</div>
 		<div class='mx-4'>
 			<SocialIcons/>

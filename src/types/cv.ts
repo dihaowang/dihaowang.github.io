@@ -55,4 +55,7 @@ export interface Presentation {
   time: string;
   journal: string;
   status: string;
+  location?: string;
+  program?: string;
+  description?: string;
 }
