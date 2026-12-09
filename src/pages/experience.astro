@@ -32,7 +32,9 @@ import { social } from '@/settings'
     <section id="qualifications" class="mb-12 scroll-mt-24">
       <h2 class="text-2xl font-bold mb-4 border-b pb-2">Certifications</h2>
       <ul class="list-disc space-y-2 pl-5">
-        {qualifications.map(item => <li>{item}</li>)}
+        {qualifications.map(({ title, numberLabel, number }) => (
+          <li>{title} <span class="text-base-content/70">· {numberLabel} {number}</span></li>
+        ))}
       </ul>
     </section>
     <section id="engagement" class="mb-10 scroll-mt-24">

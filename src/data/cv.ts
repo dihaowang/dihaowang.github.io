@@ -75,10 +75,10 @@ export const skillGroups = [
   },
 ]
 export const qualifications = [
-  'Certified Psychologist (Japan)',
-  'Certified Health Psychologist (Japan)',
-  'Senior Psychological Counselor (China)',
-  'Family Education Instructor (China)',
+  { title: "Certified Psychologist (Japan)", numberLabel: "Registration No.", number: "73406" },
+  { title: "Certified Health Psychologist (Japan)", numberLabel: "Registration No.", number: "3009" },
+  { title: "Senior Psychological Counselor (China)", numberLabel: "Certificate No.", number: "GP20QP018064538" },
+  { title: "Family Education Instructor (China)", numberLabel: "Certificate No.", number: "GP1901707451" },
 ]
 export const memberships = [
   { title: 'The Japanese Psychological Association', time: '2024–present', role: 'Member' },
@@ -163,7 +163,7 @@ export const publications: Publication[] = [
   },
 ]
 export const presentations: Presentation[] = [
-  { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', time: 'September 2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering', status: 'Co-authored oral presentation', location: 'Tokyo, Japan', program: 'https://www.jske.org/conference/jske28/program/', description: 'This presentation addressed how the experience of relief unfolds after an unpleasant stimulus ends.' },
+  { title: 'Emergence of relief following stimulus offset', authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', originalTitle: '刺激のオフセットに伴う安堵感の生起', time: 'September 16, 2026', journal: '28th Annual Meeting of the Japan Society of Kansei Engineering', status: 'Co-authored oral presentation', presenter: 'Tatsuya Iwaki', location: 'Tower Hall Funabori, Edogawa, Tokyo, Japan', program: 'https://www.jske.org/wp/wp-content/uploads/2026/06/jske28_timetable_202606151950.pdf#page=5', description: 'This presentation addressed how the experience of relief unfolds after an unpleasant stimulus ends.' },
   {
     title: 'Exploring EEG activity across evolutionary categories of disgust',
     originalTitle: '嫌悪感の進化的分類に対応した脳波活動の探求',

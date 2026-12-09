@@ -7,12 +7,23 @@ const { fullName, title } = Astro.props
 <div class="min-w-0 flex-1">
   <h1 class="mb-2 text-4xl font-bold">{fullName}</h1>
   <p class="mb-5 text-xl text-base-content/70">{title}</p>
-  <p class="mb-4 text-lg leading-relaxed">
-    I completed an M.A. in Psychology at Komazawa University. I study how emotions unfold over time and how changes in brain activity and bodily responses relate to what people feel.
-  </p>
-  <p class="mb-4 text-lg leading-relaxed">
-    I am seeking PhD opportunities in cognitive neuroscience and psychophysiology. I would be glad to hear from potential supervisors in Australia about Research Training Program (RTP) scholarship pathways and from research groups in Europe about funded doctoral projects that align with my research interests.
-  </p>
+  <div class="mb-5 space-y-4 text-lg leading-relaxed">
+    <p>
+      I completed my M.A. in Psychology at Komazawa University in 2026. My research brings together cognitive neuroscience and psychophysiology to understand how emotions unfold over time. I use EEG and physiological recordings to ask how changes in the brain and body relate to what people feel.
+    </p>
+    <p>
+      I am now looking for a PhD where I can continue studying the time course of emotion and develop my skills in computational modelling. I am exploring Research Training Program (RTP) scholarship pathways in Australia and funded doctoral projects in Europe. If our research interests overlap, I would be happy to hear from you.
+    </p>
+    <p>
+      Before my master's, I studied psychology and minored in philosophy at J. F. Oberlin University. My undergraduate thesis used fingertip pulse recordings to explore how the body responds to concealed information. At Komazawa, I turned to EEG to investigate whether different kinds of disgust follow different patterns of brain activity.
+    </p>
+    <p>
+      I am currently looking at how heart rate and skin conductance change during disgust and exploring how the sequence of earlier EEG patterns helps explain what happens next. I am especially interested in brief moments of change, such as the first seconds of relief after an unpleasant sound ends, and what we learn by comparing brain signals, bodily responses, and people's own accounts of how they feel.
+    </p>
+    <p>
+      In my spare time, I enjoy travelling and learning about different cultures, reading philosophy, and watching films. Hiking and swimming are how I like to stay active. I used to swim competitively, and I still enjoy the routine of training and having something to work towards.
+    </p>
+  </div>
   <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
     <a class="link font-medium" href={`mailto:${social.email}`}>{social.email}</a>
     <a class="link" href="/cv/">View CV</a>
