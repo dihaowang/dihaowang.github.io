@@ -21,7 +21,7 @@ export const social = {
   linkedin: 'https://www.linkedin.com/in/dihao-wang-057bb7257/',
   x: '', bluesky: '',
   github: 'https://github.com/dihaowang',
-  gitlab: '', scholar: '', inspire: '', arxiv: '',
+  gitlab: '', scholar: 'https://scholar.google.com/citations?user=0PW12egAAAAJ&hl=en', inspire: '', arxiv: '',
   orcid: 'https://orcid.org/0009-0009-6621-9244',
 }
 export const template = {
@@ -33,7 +33,7 @@ export const template = {
   base: '',
 }
 export const seo = {
-  default_title: 'Dihao Wang | Psychology and Cognitive Neuroscience',
-  default_description: 'Dihao Wang is an early-career researcher interested in EEG/ERP, emotion, psychophysiology, EEG microstates, and computational methods.',
-  default_image: '/images/social-preview.svg',
+  default_title: 'Dihao Wang | Psychology, Cognitive Neuroscience & EEG',
+  default_description: 'Dihao Wang is a psychology graduate of Komazawa University studying cognition and emotion with EEG, psychophysiology, and computational modelling.',
+  default_image: '/images/social-preview.png',
 }
