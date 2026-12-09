@@ -1,7 +1,8 @@
 ---
 import Layout from '@/layouts/Layout.astro'
 import CvTimeline from '@/components/ui/CvTimeline.astro'
-import { experiences, additionalExperience, skillGroups } from '@/data/cv'
+import EngagementList from '@/components/ui/EngagementList.astro'
+import { experiences, additionalExperience, skillGroups, qualifications, memberships, engagementActivities } from '@/data/cv'
 import { social } from '@/settings'
 ---
 <Layout title="Experience | Dihao Wang" description="Research, professional experience, and technical skills.">
@@ -27,6 +28,19 @@ import { social } from '@/settings'
     <section class="mb-12">
       <h2 class="text-2xl font-bold mb-6 border-b pb-2">Professional Experience</h2>
       <CvTimeline elements={additionalExperience} colored={true} />
+    </section>
+    <section id="qualifications" class="mb-12 scroll-mt-24">
+      <h2 class="text-2xl font-bold mb-4 border-b pb-2">Certifications</h2>
+      <ul class="list-disc space-y-2 pl-5">
+        {qualifications.map(item => <li>{item}</li>)}
+      </ul>
+    </section>
+    <section id="engagement" class="mb-10 scroll-mt-24">
+      <h2 class="text-2xl font-bold">Engagement</h2>
+      <div class="ml-0 sm:ml-4">
+        <EngagementList title="Professional Memberships" entries={memberships} />
+        <EngagementList title="Community Activities" entries={engagementActivities} />
+      </div>
     </section>
     <p class="text-lg mb-4">See <a class="link" href="/teaching/">Teaching</a> for my course and guest lecture experience.</p>
     <p class="text-lg">Find my professional profile on <a class="link" href={social.linkedin}>LinkedIn</a>.</p>

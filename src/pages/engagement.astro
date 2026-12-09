@@ -1,13 +1,3 @@
 ---
-import Layout from '@/layouts/Layout.astro'
-import EngagementList from '@/components/ui/EngagementList.astro'
-import { memberships, engagementActivities } from '@/data/cv'
+return Astro.redirect('/experience/#engagement', 301)
 ---
-<Layout title="Engagement | Dihao Wang" description="Professional memberships and community volunteering.">
-  <div>
-    <h1 class="text-3xl font-bold">Engagement</h1>
-    <EngagementList title="Professional Memberships" entries={memberships} />
-    <EngagementList title="Community Activities" entries={engagementActivities} />
-    <p class="mt-8">See <a class="link" href="/talks/">Presentations</a> and <a class="link" href="/teaching/">Teaching</a> for academic activities.</p>
-  </div>
-</Layout>

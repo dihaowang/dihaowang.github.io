@@ -1,0 +1,28 @@
+---
+import { education } from '@/data/cv'
+---
+<section class="border-b py-10" id="education">
+  <h2 class="mb-5 text-3xl font-bold">Academic Background</h2>
+  <div class="space-y-6">
+    {education.map(entry => (
+      <article>
+        <h3 class="text-xl font-semibold">{entry.degree} · {entry.school}</h3>
+        <p class="mt-1 text-base-content/70">{entry.time} · {entry.location}{entry.minor && ` · Minor in ${entry.minor}`}</p>
+        <p class="mt-2 leading-relaxed">{entry.description}</p>
+        {entry.supervisor && (
+          <p class="mt-2 leading-relaxed">
+            Supervised by <a class="link" href={entry.supervisor.url}>Prof. {entry.supervisor.name}</a>, {entry.supervisor.title.charAt(0).toLowerCase() + entry.supervisor.title.slice(1)}. Research interests include {entry.supervisor.field.charAt(0).toLowerCase() + entry.supervisor.field.slice(1)}.
+            {entry.supervisor.labUrl && <> <a class="link" href={entry.supervisor.labUrl}>Iwaki Lab</a></>}
+          </p>
+        )}
+        {entry.gpa && (
+          <div class="mt-2">
+            <p>{entry.gpa.label} · {entry.gpa.value}{entry.thesisGrade && ` · Thesis grade ${entry.thesisGrade}`}</p>
+            {entry.gpa.note && <p class="mt-1 text-sm text-base-content/70">{entry.gpa.note}</p>}
+          </div>
+        )}
+      </article>
+    ))}
+  </div>
+  <p class="mt-6"><a class="link" href="/experience/#qualifications">View certifications</a></p>
+</section>

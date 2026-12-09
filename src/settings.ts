@@ -17,7 +17,7 @@ export const profile: Profile = {
   ],
 }
 export const social = {
-  email: '',
+  email: 'outekikou@gmail.com',
   linkedin: 'https://www.linkedin.com/in/dihao-wang-057bb7257/',
   x: '', bluesky: '',
   github: 'https://github.com/dihaowang',

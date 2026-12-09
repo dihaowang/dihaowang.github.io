@@ -7,12 +7,10 @@ const { fullName } = profile
 const currentPath = Astro.url.pathname.slice(template.base.length).replace(/\/?$/, '/')
 const pages = [
   { path: '/', label: 'Home' },
-  { path: '/research/', label: 'Research' },
   { path: '/papers/', label: 'Publications' },
   { path: '/talks/', label: 'Presentations' },
   { path: '/teaching/', label: 'Teaching' },
   { path: '/experience/', label: 'Experience' },
-  { path: '/engagement/', label: 'Engagement' },
   { path: '/cv/', label: 'CV' },
 ]
 ---
@@ -23,7 +21,7 @@ const pages = [
 		<div>
 			<div class='flex justify-center items-center flex-col'>
                 <ProfilePortrait />
-				<h1 class="text-lg font-black mt-8 hidden lg:block">{fullName}</h1>
+				<p class="text-lg font-black mt-8 hidden lg:block">{fullName}</p>
 			</div>
       <nav class="mx-4 mt-10" aria-label="Site navigation">
         <ul class="menu menu-md w-full gap-2">

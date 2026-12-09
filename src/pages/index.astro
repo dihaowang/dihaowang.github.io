@@ -1,25 +1,49 @@
 ---
 import Layout from '../layouts/Layout.astro'
-import { profile, template } from '@/settings'
+import { profile } from '@/settings'
 import { publications } from '@/data/cv'
 import Hero from '@/components/ui/Hero.astro'
 import Grid from '@/components/ui/Grid.astro'
 import ArticleList from '@/components/ui/ArticleList.astro'
-import Welcome from '@/components/Welcome.astro'
+import AcademicBackground from '@/components/AcademicBackground.astro'
+
 const { fullName, title, research_areas } = profile
-const featuredDois = [
-  '10.1016/j.ijpsycho.2026.113451',
-  '10.1016/j.biopsycho.2026.109413',
-  '10.54254/2753-7102/2026.32773',
-]
-const featuredPublications = featuredDois.flatMap(doi => publications.filter(paper => paper.doi === doi))
+const featuredPublications = publications.filter(paper => paper.category === 'journal')
 ---
 <Layout>
   <div>
-    <section class="flex flex-col items-start gap-6 border-b pb-12 lg:flex-row lg:items-center lg:gap-8"><Hero fullName={fullName} title={title} /></section>
-    <Welcome />
-    <section class="py-12 border-b"><Grid gridTitle="Research Interests" gridItems={research_areas} /></section>
-    {featuredPublications.length > 0 && <section class="py-12"><ArticleList listTitle="Selected Publications" listItems={featuredPublications} /><a class="link inline-block mt-6" href={`${template.base}/papers/`}>View all publications</a></section>}
-    <section class="py-12"><h2 class="text-3xl font-bold mb-6">Connect</h2><p class="text-lg">Find my academic and professional profiles on <a class="link" href="https://orcid.org/0009-0009-6621-9244">ORCID</a>, <a class="link" href="https://www.linkedin.com/in/dihao-wang-057bb7257/">LinkedIn</a>, and <a class="link" href="https://github.com/dihaowang">GitHub</a>.</p></section>
+    <section class="flex flex-col items-start gap-6 border-b pb-10 lg:flex-row lg:items-start lg:gap-10">
+      <Hero fullName={fullName} title={title} />
+    </section>
+    <AcademicBackground />
+    <section class="space-y-9 border-b py-10" id="research">
+      <Grid gridTitle="Research Interests" gridItems={research_areas} />
+      <div>
+        <h2 class="mb-5 text-2xl font-bold">Selected Research Projects</h2>
+        <ul class="space-y-5">
+          <li>
+            <h3 class="text-xl font-semibold">How different forms of disgust unfold</h3>
+            <p class="mt-1 leading-relaxed">For my master's research, I used EEG microstate analysis to compare large-scale patterns of brain activity as people watched videos eliciting core, animal-reminder, or moral disgust. My follow-up work examines how heart rate and skin conductance change during those same recordings.</p>
+          </li>
+          <li>
+            <h3 class="text-xl font-semibold">When relief begins</h3>
+            <p class="mt-1 leading-relaxed">With colleagues at Komazawa University, I studied how relief emerges after an unpleasant sound ends. We used continuous ratings and EEG to track the timing of the experience and its neural correlates.</p>
+          </li>
+          <li>
+            <h3 class="text-xl font-semibold">Modelling sequences of brain activity</h3>
+            <p class="mt-1 leading-relaxed">I am exploring whether the history of EEG microstates helps predict which brain state comes next, after accounting for how long the current state lasts. I am particularly interested in how statistical and machine-learning models can help us ask more precise questions about the timing of emotion.</p>
+          </li>
+        </ul>
+        <p class="mt-5"><a class="link" href="/papers/">Publications and ongoing manuscripts</a></p>
+      </div>
+    </section>
+    <section class="border-b py-10">
+      <ArticleList listTitle="Selected Publications" listItems={featuredPublications} />
+      <a class="link mt-6 inline-block" href="/papers/">View all publications</a>
+    </section>
+    <section class="py-10">
+      <h2 class="mb-4 text-3xl font-bold">Outside Research</h2>
+      <p class="text-lg leading-relaxed">I enjoy hiking and swimming. I used to swim competitively, and I still have a swimmer’s instinct to see if I can go a little faster.</p>
+    </section>
   </div>
 </Layout>

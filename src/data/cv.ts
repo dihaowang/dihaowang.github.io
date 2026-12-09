@@ -74,6 +74,12 @@ export const skillGroups = [
     items: ['Manuscript writing', 'Conference posters and presentations', 'Instructional materials and lab support'],
   },
 ]
+export const qualifications = [
+  'Certified Psychologist (Japan)',
+  'Certified Health Psychologist (Japan)',
+  'Senior Psychological Counselor (China)',
+  'Family Education Instructor (China)',
+]
 export const memberships = [
   { title: 'The Japanese Psychological Association', time: '2024–present', role: 'Member' },
   { title: 'Japanese Society for Physiological Psychology and Psychophysiology', time: '2024–present', role: 'Member' },
@@ -101,17 +107,17 @@ export const publications: Publication[] = [
   },
   {
     category: 'journal', status: 'Published journal article', time: '2026',
-    title: 'A chaos-based analysis of finger plethysmogram for deception detection: effects of stimulus similarity on concealed information processing',
-    authors: 'Dihao Wang', journal: 'Advances in Social Behavior Research, 17(4), 83–90',
-    doi: '10.54254/2753-7102/2026.32773', link: 'https://doi.org/10.54254/2753-7102/2026.32773',
-    abstract: 'An examination of chaotic dynamics in fingertip pulse signals during concealed information processing.',
-  },
-  {
-    category: 'journal', status: 'Published journal article', time: '2026',
     title: 'Relief emerges as an offset-locked emotional response: Self-reported and neural evidence',
     authors: 'Tatsuya Iwaki, Dihao Wang, Yudai Abe', journal: 'Biological Psychology, 211, 109413',
     doi: '10.1016/j.biopsycho.2026.109413', link: 'https://doi.org/10.1016/j.biopsycho.2026.109413',
     abstract: 'A study of relief following aversive stimulus termination, combining continuous subjective ratings and EEG.',
+  },
+  {
+    category: 'journal', status: 'Published journal article', time: '2026',
+    title: 'A chaos-based analysis of finger plethysmogram for deception detection: effects of stimulus similarity on concealed information processing',
+    authors: 'Dihao Wang', journal: 'Advances in Social Behavior Research, 17(4), 83–90',
+    doi: '10.54254/2753-7102/2026.32773', link: 'https://doi.org/10.54254/2753-7102/2026.32773',
+    abstract: 'An examination of chaotic dynamics in fingertip pulse signals during concealed information processing.',
   },
   {
     category: 'conference', status: 'Published conference paper', time: '2026',
@@ -138,9 +144,22 @@ export const publications: Publication[] = [
     doi: '10.54254/2753-8818/58/20241336', link: 'https://doi.org/10.54254/2753-8818/58/20241336',
   },
   {
-    category: 'manuscript', status: 'Manuscript in preparation · not published', time: '2026',
-    title: 'Temporal Coupling Between EEG Microstate Dynamics and Autonomic Responses During Disgust Processing',
+    category: 'manuscript', status: 'Submission in progress · Journal of Psychophysiology', time: '2026',
+    title: 'Autonomic responses to three types of disgust during video viewing: Temporal trajectories and mean changes',
     authors: 'Dihao Wang, Tatsuya Iwaki', journal: '',
+    abstract: 'A secondary analysis comparing the time courses and mean changes of heart rate and skin conductance across three disgust domains and a neutral condition.',
+  },
+  {
+    category: 'manuscript', status: 'Conference paper in preparation · Tentative IEEE submission', time: '',
+    title: 'Duration-Adjusted Deep Sequence Learning for Higher-Order History Dependence in Emotional EEG Microstates',
+    authors: '', journal: '',
+    abstract: 'This draft uses duration-aware sequence models to test whether earlier EEG microstates improve prediction of later transitions during emotion processing.',
+  },
+  {
+    category: 'manuscript', status: 'Collaborative manuscript in preparation', time: '',
+    title: 'Personalizing VR music companionship for community-dwelling older adults',
+    authors: '', journal: '',
+    abstract: 'A semi-synthetic study of how to select music and virtual companion responses using prior exposures and simulated emotional recovery trajectories.',
   },
 ]
 export const presentations: Presentation[] = [
