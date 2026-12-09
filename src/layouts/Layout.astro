@@ -88,6 +88,14 @@ const {
 				<Navbar />
 			</div>
 		</div>
+		{import.meta.env.PROD && (
+			<script
+				is:inline
+				type="module"
+				src="https://static.cloudflareinsights.com/beacon.min.js"
+				data-cf-beacon='{"token":"6594faa6385b4abd96968f0bee8e9b7b"}'
+			></script>
+		)}
 	</body>
 </html>
 
