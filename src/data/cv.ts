@@ -54,7 +54,13 @@ export const education: Education[] = [
 ]
 export const experiences: Experience[] = [
   { company: 'Komazawa University', time: 'Aug 2025 - Oct 2025', title: 'Research Assistant', location: 'Tokyo, Japan', description: 'Supported a psychophysiological study of relief following stimulus offset, including experiment preparation, participant coordination, data quality checks, and conference materials.' },
-  { company: 'Komazawa University', time: 'Apr 2024 - Jan 2026', title: 'Teaching Assistant', location: 'Tokyo, Japan', description: 'Supported Artificial Intelligence I/II over four semesters and Biological Information Processing in Fall 2025, including laboratory sessions and physiological signal recording and analysis.' },
+  { company: 'Komazawa University', time: 'Apr 2024 - Jan 2026', title: 'Teaching Assistant', location: 'Tokyo, Japan', description: 'Supported Artificial Intelligence I and II over four semesters. Guided MATLAB analysis of sample physiological recordings in Biological Information Processing in Fall 2024 and Fall 2025.' },
+]
+export const languageSkills = [
+  'Mandarin Chinese (native)',
+  'English (academic and scientific writing)',
+  'Japanese (JLPT N1)',
+  'French (CEFR A1)',
 ]
 export const skillGroups = [
   {
@@ -72,6 +78,10 @@ export const skillGroups = [
   {
     title: 'Research Communication',
     items: ['Manuscript writing', 'Conference posters and presentations', 'Instructional materials and lab support'],
+  },
+  {
+    title: 'Languages',
+    items: languageSkills,
   },
 ]
 export const qualifications = [
